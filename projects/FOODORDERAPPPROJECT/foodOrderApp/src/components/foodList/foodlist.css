@@ -1,0 +1,41 @@
+.list {
+  background-color: white;
+  margin: 50px 20%;
+  padding: 20px;
+  border-radius: 10px;
+  width: 80%;
+}
+@media (min-width: 700px) {
+  .list {
+    width: 60%;
+  }
+}
+.close-order-buttons {
+  display: flex;
+  gap: 20px;
+  justify-content: right;
+}
+.close-order-buttons button {
+  padding: 7px 20px;
+  border-radius: 20px;
+  border: 1px solid red;
+  cursor: pointer;
+}
+.order-btn {
+  background-color: red;
+  color: white;
+}
+.close-btn {
+  background-color: transparent;
+  color: red;
+}
+.close-order-buttons button:hover {
+  background-color: rgb(150, 0, 0);
+}
+.close-btn:hover {
+  color: white;
+}
+.pri-amo {
+  display: flex;
+  gap: 20px;
+}
